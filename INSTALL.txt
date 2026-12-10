@@ -1,0 +1,5 @@
+Recovery Center V4.6 — Local decryption download page
+
+Upload local-decryption.html and CRYPT14-Local-Tool-V1.zip to the same GitHub Pages folder. Do not extract the inner ZIP into the public website. Open local-decryption.html on the published site and download the inner ZIP. Use the contained HTML utility offline. No index, dashboard, SQL, cloud config or Edge Function changes. No connection to backup records, phone numbers or encryption keys.
+
+Existing CRYPT14 engine reused unchanged. Its original limitations and test notes remain in the inner ZIP. This update checks packaging and page linkage only; live deployment, real WhatsApp backup compatibility and browser end-to-end operation are not verified.
